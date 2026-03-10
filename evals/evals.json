@@ -1,0 +1,23 @@
+{
+  "skill_name": "ecommerce-main-image",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我生成一张耳机的电商主图，产品图是 https://oss.yeadon.top/test_product.png，产品名称是「无线降噪耳机」，风格要清新日系，场景是咖啡馆，平台是 shopee",
+      "expected_output": "成功生成主图，保存到本地 output/ 目录，并返回 R2 公开 URL（https://oss.yeadon.top/ecommerce-images/...）",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "用这张图 https://oss.yeadon.top/test_product.png 做 2 张产品主图，产品是「保温水杯」，场景选自然森林，极简主义风格，平台 taobao",
+      "expected_output": "生成 2 张主图，各自有本地路径和 CDN URL",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "生成主图：产品图 https://oss.yeadon.top/test_product.png，产品名 Coffee Mug，夜晚氛围风格，工业风场景，amazon 平台，4:3 尺寸",
+      "expected_output": "生成 1 张主图，使用 4:3 尺寸，夜晚氛围风格，工业风场景",
+      "files": []
+    }
+  ]
+}
