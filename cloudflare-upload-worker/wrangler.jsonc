@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ecommerce-main-image-gateway",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-03-11",
+  "workers_dev": false,
+  "routes": [
+    {
+      "pattern": "upload.yeadon.top/*",
+      "zone_name": "yeadon.top"
+    }
+  ],
+  "vars": {
+    "UPLOAD_PREFIX": "ecommerce-images",
+    "MAX_UPLOAD_BYTES": "15728640",
+    "PUBLIC_BASE_URL": "https://upload.yeadon.top"
+  },
+  "r2_buckets": [
+    {
+      "binding": "IMAGES_BUCKET",
+      "bucket_name": "ecommerce-main-image-assets"
+    }
+  ]
+}
